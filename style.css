@@ -30,11 +30,14 @@ html, body {
   cursor: grabbing;
 }
 
-#loading {
-  position: absolute;
-  color: #3a6a9a;
+#version {
+  position: fixed;
+  bottom: 14px;
+  right: 16px;
   font-family: 'Courier New', monospace;
-  font-size: 13px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  color: rgba(60, 110, 170, 0.6);
+  letter-spacing: 1px;
   pointer-events: none;
+  user-select: none;
 }
